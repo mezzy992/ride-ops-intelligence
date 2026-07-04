@@ -1,0 +1,6 @@
+venv/
+.env
+__pycache__/
+*.pyc
+rides_raw.csv
+rides_large.csv
